@@ -1,0 +1,6 @@
+{
+  "name": "Deadline Guardian AI",
+  "description": "A elegant and secure full-stack deadline tracker and productivity assistant.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
